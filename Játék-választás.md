@@ -1,0 +1,2 @@
+A képen látható bábúkra, kattintva tudsz játékot választani, ezek a bábúk regisztráció után elérhetőek a játékválasztó (Lobby) szerveren. A lobby szerverre a **/lobby** paranccsal bármikor vissza tudsz menni!<br><br>
+![](https://www.aiboxcraft.tk/wiki/szervervalasztas.png)
